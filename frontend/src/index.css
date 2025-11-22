@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Poppins:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-lightWhite: #FCFCFC;
+  --color-deepBlack: #333333;
+  --color-lightGray: #888888;
+  --color-blushPink: #F7DDE2;
+
+
+  --font-heading: "Instrument Serif", serif;
+  --font-body: "Poppins", sans-serif;
+
+}
+
+@layer base {
+  body {
+    @apply m-0 p-0 text-deepBlack font-body;
+  }
+}
+
+@layer components {
+  .nav-links {
+    @apply text-2xl font-heading hover:underline;
+  }
+
+  h3 {
+    @apply text-sm py-2 text-deepBlack;
+  }
+
+  input {
+    @apply border border-lightGray rounded-full w-full py-1 px-3 my-2;
+  }
+}
